@@ -8,6 +8,15 @@ The system follows a layered architecture and demonstrates core client-server co
 
 ---
 
+## GitHub Repository:
+https://github.com/SemikaVidusha/SmartCampusAPI_Tomcat.git
+
+---
+
+## Demo Video:
+https://drive.google.com/file/d/1gMiOmmMxwOd0MC6C0VvY6seZRg0uriD_/view?usp=drive_link
+---
+
 ## Architecture Design
 
 The project is organized into the following layers:
