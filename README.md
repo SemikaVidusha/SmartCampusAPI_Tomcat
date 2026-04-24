@@ -14,7 +14,7 @@ https://github.com/SemikaVidusha/SmartCampusAPI_Tomcat.git
 ---
 
 ## Demo Video:
-https://drive.google.com/file/d/1gMiOmmMxwOd0MC6C0VvY6seZRg0uriD_/view?usp=drive_link
+https://drive.google.com/file/d/1gMiOmmMxwOd0MC6C0VvY6seZRg0uriD_/view?usp=sharing
 ---
 
 ## Architecture Design
